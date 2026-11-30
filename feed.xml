@@ -35,7 +35,21 @@ Unofficial fan project, not affiliated with Greater Than Games.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <copyright>Rabbit Hole Radio – unofficial fan project</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 16:23:48 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:35:32 +0000</lastBuildDate>
+    <item>
+      <title>The Kingdom of England – Buildings, Buildings, and More Buildings</title>
+      <description><![CDATA[<p>Mara and Theo take on England, the adversary many players call the final exam of Spirit Island&#x27;s base game. We go through the design diary, every level from Indentured Servants to Independent Resolve, the tricky build rules, what the digital game data says about win rates, and the strategies experienced players on BoardGameGeek swear by: growing during the slow start, carving out pockets, steering the escalation, and why &quot;destroy&quot; beats &quot;damage&quot; from level five on. Plus which spirits shine and which struggle.</p><p>This episode is AI-generated and made for personal use; everyone is welcome to listen. Unofficial fan project, not affiliated with Greater Than Games. Sources: BoardGameGeek posts, the official rulebook and the community rules FAQ (full list available).</p>]]></description>
+      <itunes:summary>Mara and Theo take on England, the adversary many players call the final exam of Spirit Island's base game. We go through the design diary, every level from Indentured Servants to Independent Resolve, the tricky build rules, what the digital game data says about win rates, and the strategies experienced players on BoardGameGeek swear by: growing during the slow start, carving out pockets, steering the escalation, and why "destroy" beats "damage" from level five on. Plus which spirits shine and which struggle.
 
+This episode is AI-generated and made for personal use; everyone is welcome to listen. Unofficial fan project, not affiliated with Greater Than Games. Sources: BoardGameGeek posts, the official rulebook and the community rules FAQ (full list available).</itunes:summary>
+      <enclosure url="https://cb9rp85r2y-cpu.github.io/spirit-island-podcast/episodes/001-england.mp3" length="22817689" type="audio/mpeg"/>
+      <guid isPermaLink="false">ffb2f5a4-8c77-4153-8f34-8be80158e468</guid>
+      <pubDate>Mon, 30 Nov 2026 18:35:32 +0000</pubDate>
+      <itunes:duration>00:23:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>1</itunes:episode>
+      <itunes:image href="https://cb9rp85r2y-cpu.github.io/spirit-island-podcast/cover.jpg"/>
+    </item>
   </channel>
 </rss>
