@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:atom="http://www.w3.org/2005/Atom"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Two Voices Stir the Island – Conversations on Spirit Island</title>
+    <link>https://cb9rp85r2y-cpu.github.io/spirit-island-podcast/</link>
+    <atom:link href="https://cb9rp85r2y-cpu.github.io/spirit-island-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>en</language>
+    <description><![CDATA[A deep-dive podcast about the cooperative board game Spirit Island – spirits, adversaries, matchups and strategy, with all the nerdy detail.
+
+Full transparency: this podcast is AI-generated. I create it for myself to learn more about a game I love – script and voices are made with AI. If you're into Spirit Island too, you're very welcome to listen along.
+
+Unofficial fan project, not affiliated with Greater Than Games.]]></description>
+    <itunes:summary>A deep-dive podcast about the cooperative board game Spirit Island – spirits, adversaries, matchups and strategy, with all the nerdy detail.
+
+Full transparency: this podcast is AI-generated. I create it for myself to learn more about a game I love – script and voices are made with AI. If you're into Spirit Island too, you're very welcome to listen along.
+
+Unofficial fan project, not affiliated with Greater Than Games.</itunes:summary>
+    <itunes:author>Rabbit Hole Radio</itunes:author>
+    <itunes:owner>
+      <itunes:name>Rabbit Hole Radio</itunes:name>
+      <itunes:email>socials.daily218@passinbox.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://cb9rp85r2y-cpu.github.io/spirit-island-podcast/cover.jpg"/>
+    <image>
+      <url>https://cb9rp85r2y-cpu.github.io/spirit-island-podcast/cover.jpg</url>
+      <title>Two Voices Stir the Island – Conversations on Spirit Island</title>
+      <link>https://cb9rp85r2y-cpu.github.io/spirit-island-podcast/</link>
+    </image>
+    <itunes:category text="Leisure">
+      <itunes:category text="Games"/>
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <copyright>Rabbit Hole Radio – unofficial fan project</copyright>
+    <lastBuildDate>Mon, 30 Nov 2026 16:23:48 +0000</lastBuildDate>
+
+  </channel>
+</rss>
